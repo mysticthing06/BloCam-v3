@@ -1,0 +1,1 @@
+-keep class com.s22recorder.pro.** { *; }

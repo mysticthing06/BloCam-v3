@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BloCam</string>
+    <string name="accessibility_service_label">BloCam Ses Tuşu Tetikleyici</string>
+    <string name="accessibility_service_desc">Ekran kapalıyken ses kısma tuşuna basarak BloCam video kaydını başlatıp durdurmanızı sağlar.</string>
+</resources>

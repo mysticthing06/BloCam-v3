@@ -1,0 +1,29 @@
+<resources>
+    <!-- Gündüz (Light) Modu - Lacivert Vurgulu -->
+    <color name="bg_screen">#F2F4F8</color>
+    <color name="bg_header">#FFFFFF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_section_header">#E9EDF5</color>
+    <color name="bg_input">#EEF1F6</color>
+    <color name="bg_segment_container">#E4E8F1</color>
+    <color name="divider_color">#D5DCE8</color>
+
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#6B7280</color>
+
+    <!-- Lacivert (Navy Blue) Ana Renk Paleti -->
+    <color name="accent_navy">#1B3B82</color>
+    <color name="accent_navy_bright">#234A9E</color>
+    <color name="accent_navy_soft">#DCE4F7</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <color name="btn_stop">#8B1E3F</color>
+    <color name="status_idle_text">#1B3B82</color>
+    <color name="status_rec_bg">#1B3B82</color>
+    <color name="status_rec_text">#FFFFFF</color>
+
+    <color name="switch_track_off">#CBD2DF</color>
+    <color name="switch_thumb">#FFFFFF</color>
+    <color name="icon_tint">#374151</color>
+</resources>
